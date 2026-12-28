@@ -12,7 +12,7 @@ A library is a `.blocks_lib` file, which adds blocks, components, and samples to
 | Directory                 | Library        | Toolbox categories                        | Components                                                             | Samples                               |
 |---------------------------|----------------|-------------------------------------------|------------------------------------------------------------------------|---------------------------------------|
 | `libraries/ctre/phoenix/` | CTRE Phoenix 6 |                                           | CANcoder, CANdi, CANdle, CANrange, Pigeon2, Pigeon3, TalonFX, TalonFXS | DifferentialDriveTalonFX              |
-| `libraries/rev_robotics/` | REV Robotics   | A301, CIEColor, ColorMatch, ColorSensorV3 | A301, ColorSensorV3, SparkMax                                          | DifferentialDrive301, MecanumRobot301 |
+| `libraries/rev_robotics/` | REV Robotics   | A301, CIEColor, ColorMatch, ColorSensorV3 | A301, ColorSensorV3, SparkLite, SparkMax                               | DifferentialDrive301, MecanumRobot301 |
 
 CTRE Phoenix 6 is for CTR Electronics hardware. See
 [its README](libraries/ctre/phoenix/README.md) for how it is generated from `phoenix6`.
